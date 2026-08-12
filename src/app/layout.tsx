@@ -10,8 +10,13 @@ const mplusrounded1c = M_PLUS_Rounded_1c({
 });
 
 export const metadata: Metadata = {
-  title: "Saleskuy! Inventory Management",
-  description: "Inventory Management System for Saleskuy!",
+  title: "Nventories",
+  description: "Smart Inventory & Stock Management System for Nventories",
+  icons: {
+    icon: "/images/favicon.png",
+    shortcut: "/images/favicon.png",
+    apple: "/images/favicon.png",
+  },
 };
 
 export default function RootLayout({
