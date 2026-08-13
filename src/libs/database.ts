@@ -4,7 +4,7 @@ const isProduction = process.env.NODE_ENV === "production";
 
 const pool = new Pool({
   connectionString: process.env.POSTGRES_URL,
-  ssl: isProduction ? { rejectUnauthorized: true } : { rejectUnauthorized: false },
+  ssl: { rejectUnauthorized: false },
 });
 
 export { pool };
